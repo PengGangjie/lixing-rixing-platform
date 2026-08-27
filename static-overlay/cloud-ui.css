@@ -1,0 +1,15 @@
+/* 砺行 · 日省 云端轻量样式 */
+:root {
+  --lixing-warm: #c67a2e;
+  --lixing-bg: #f7f2e8;
+}
+body {
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.topnav {
+  background: rgba(247, 242, 232, 0.92) !important;
+}
+.topnav-cta {
+  background: #3d3428 !important;
+}

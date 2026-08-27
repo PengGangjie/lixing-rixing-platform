@@ -1,0 +1,10 @@
+{
+  "repo_url": "https://github.com/PengGangjie/lixing-rixing-platform",
+  "service_name": "lixing-rixing",
+  "branch": "main",
+  "env_vars": {
+    "APP_MODE": "prod",
+    "LOG_LEVEL": "info",
+    "PUBLIC_BASE_URL": "https://lixing-rixing.ai-builders.space"
+  }
+}
